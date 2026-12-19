@@ -2,6 +2,38 @@
   "version": 4,
   "targets": {
     "net11.0": {
+      "Microsoft.Extensions.Configuration.Abstractions/11.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/net11.0/_._": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net11.0/_._": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net10.0/_._": {}
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/11.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/net11.0/_._": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net11.0/_._": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net10.0/_._": {}
+        }
+      },
       "ImmoSpace.Application/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v11.0",
@@ -28,6 +60,62 @@
     }
   },
   "libraries": {
+    "Microsoft.Extensions.Configuration.Abstractions/11.0.1": {
+      "sha512": "CI0iTr43i1xSmieuS8CqlQ/8zDM8vqMaa2j7kIM7yAodxqVuC+t8J1B9WCqbJ7EGOMwSWg0lQVAP6xAANuVuVg==",
+      "type": "package",
+      "path": "microsoft.extensions.configuration.abstractions/11.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net10.0/_._",
+        "buildTransitive/net461/Microsoft.Extensions.Configuration.Abstractions.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.Configuration.Abstractions.targets",
+        "lib/net10.0/Microsoft.Extensions.Configuration.Abstractions.dll",
+        "lib/net10.0/Microsoft.Extensions.Configuration.Abstractions.xml",
+        "lib/net11.0/Microsoft.Extensions.Configuration.Abstractions.dll",
+        "lib/net11.0/Microsoft.Extensions.Configuration.Abstractions.xml",
+        "lib/net462/Microsoft.Extensions.Configuration.Abstractions.dll",
+        "lib/net462/Microsoft.Extensions.Configuration.Abstractions.xml",
+        "lib/netstandard2.0/Microsoft.Extensions.Configuration.Abstractions.dll",
+        "lib/netstandard2.0/Microsoft.Extensions.Configuration.Abstractions.xml",
+        "microsoft.extensions.configuration.abstractions.11.0.1.nupkg.sha512",
+        "microsoft.extensions.configuration.abstractions.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/11.0.1": {
+      "sha512": "mvuQFlzKlwR+g6igrL1So6G1IpOCDwbAHe46fMoynN1nE9G9QS8v6AZYiefkUYS0wq91kr69AgMufn0MuvvDig==",
+      "type": "package",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/11.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net10.0/_._",
+        "buildTransitive/net461/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+        "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/net11.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net11.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "microsoft.extensions.dependencyinjection.abstractions.11.0.1.nupkg.sha512",
+        "microsoft.extensions.dependencyinjection.abstractions.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
     "ImmoSpace.Application/1.0.0": {
       "type": "project",
       "path": "../ImmoSpace.Application/ImmoSpace.Application.csproj",
@@ -42,7 +130,9 @@
   "projectFileDependencyGroups": {
     "net11.0": [
       "ImmoSpace.Application >= 1.0.0",
-      "ImmoSpace.Domain >= 1.0.0"
+      "ImmoSpace.Domain >= 1.0.0",
+      "Microsoft.Extensions.Configuration.Abstractions >= 11.0.1",
+      "Microsoft.Extensions.DependencyInjection.Abstractions >= 11.0.1"
     ]
   },
   "packageFolders": {
@@ -96,6 +186,16 @@
       "net11.0": {
         "framework": "net11.0",
         "targetAlias": "net11.0",
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": {
+            "target": "Package",
+            "version": "[11.0.1, )"
+          },
+          "Microsoft.Extensions.DependencyInjection.Abstractions": {
+            "target": "Package",
+            "version": "[11.0.1, )"
+          }
+        },
         "imports": [
           "net461",
           "net462",
@@ -425,5 +525,27 @@
         }
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Le PackageReference Microsoft.Extensions.DependencyInjection.Abstractions ne sera pas supprimé. Ce package est disponible automatiquement et n’a pas besoin d’être référencé explicitement. Supprimez l’élément PackageReference.",
+      "libraryId": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "targetGraphs": [
+        "net11.0"
+      ]
+    },
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Le PackageReference Microsoft.Extensions.Configuration.Abstractions ne sera pas supprimé. Ce package est disponible automatiquement et n’a pas besoin d’être référencé explicitement. Supprimez l’élément PackageReference.",
+      "libraryId": "Microsoft.Extensions.Configuration.Abstractions",
+      "targetGraphs": [
+        "net11.0"
+      ]
+    }
+  ]
 }
