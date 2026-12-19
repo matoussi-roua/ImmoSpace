@@ -51,3 +51,6 @@ C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\bin\Debug\net11.0\I
 C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\bin\Debug\net11.0\ImmoSpace.Application.pdb
 C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\bin\Debug\net11.0\ImmoSpace.Infrastructure.pdb
 C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\bin\Debug\net11.0\ImmoSpace.Domain.pdb
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\bin\Debug\net11.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\bin\Debug\net11.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\bin\Debug\net11.0\Swashbuckle.AspNetCore.SwaggerUI.dll

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ImmoSpace.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ca612a5cd3444ebce8b5b654e0c72f5539a560bd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+99c68f136b514dfaf1b42c2e33ba4a11ed0932f0")]
 [assembly: System.Reflection.AssemblyProductAttribute("ImmoSpace.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ImmoSpace.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
