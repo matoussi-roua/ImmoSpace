@@ -36,6 +36,43 @@
             "related": ".pdb;.xml"
           }
         }
+      },
+      "ImmoSpace.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "dependencies": {
+          "ImmoSpace.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/ImmoSpace.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ImmoSpace.Application.dll": {}
+        }
+      },
+      "ImmoSpace.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "compile": {
+          "bin/placeholder/ImmoSpace.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ImmoSpace.Domain.dll": {}
+        }
+      },
+      "ImmoSpace.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "dependencies": {
+          "ImmoSpace.Application": "1.0.0",
+          "ImmoSpace.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/ImmoSpace.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ImmoSpace.Infrastructure.dll": {}
+        }
       }
     }
   },
@@ -75,10 +112,27 @@
         "microsoft.openapi.3.11.0.nupkg.sha512",
         "microsoft.openapi.nuspec"
       ]
+    },
+    "ImmoSpace.Application/1.0.0": {
+      "type": "project",
+      "path": "../ImmoSpace.Application/ImmoSpace.Application.csproj",
+      "msbuildProject": "../ImmoSpace.Application/ImmoSpace.Application.csproj"
+    },
+    "ImmoSpace.Domain/1.0.0": {
+      "type": "project",
+      "path": "../ImmoSpace.Domain/ImmoSpace.Domain.csproj",
+      "msbuildProject": "../ImmoSpace.Domain/ImmoSpace.Domain.csproj"
+    },
+    "ImmoSpace.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../ImmoSpace.Infrastructure/ImmoSpace.Infrastructure.csproj",
+      "msbuildProject": "../ImmoSpace.Infrastructure/ImmoSpace.Infrastructure.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net11.0": [
+      "ImmoSpace.Application >= 1.0.0",
+      "ImmoSpace.Infrastructure >= 1.0.0",
       "Microsoft.AspNetCore.OpenApi >= 11.0.1"
     ]
   },
@@ -107,7 +161,14 @@
         "net11.0": {
           "framework": "net11.0",
           "targetAlias": "net11.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\rouam\\OneDrive\\Desktop\\.net\\ImmoSpace\\ImmoSpace.Application\\ImmoSpace.Application.csproj": {
+              "projectPath": "C:\\Users\\rouam\\OneDrive\\Desktop\\.net\\ImmoSpace\\ImmoSpace.Application\\ImmoSpace.Application.csproj"
+            },
+            "C:\\Users\\rouam\\OneDrive\\Desktop\\.net\\ImmoSpace\\ImmoSpace.Infrastructure\\ImmoSpace.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\rouam\\OneDrive\\Desktop\\.net\\ImmoSpace\\ImmoSpace.Infrastructure\\ImmoSpace.Infrastructure.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

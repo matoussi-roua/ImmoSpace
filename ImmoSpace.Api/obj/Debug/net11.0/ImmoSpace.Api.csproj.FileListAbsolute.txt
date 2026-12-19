@@ -45,3 +45,9 @@ C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\obj\Debug\net11.0\r
 C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\obj\Debug\net11.0\ImmoSpace.Api.pdb
 C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\obj\Debug\net11.0\ImmoSpace.Api.genruntimeconfig.cache
 C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\obj\Debug\net11.0\ref\ImmoSpace.Api.dll
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\bin\Debug\net11.0\ImmoSpace.Application.dll
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\bin\Debug\net11.0\ImmoSpace.Domain.dll
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\bin\Debug\net11.0\ImmoSpace.Infrastructure.dll
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\bin\Debug\net11.0\ImmoSpace.Application.pdb
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\bin\Debug\net11.0\ImmoSpace.Infrastructure.pdb
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Api\bin\Debug\net11.0\ImmoSpace.Domain.pdb

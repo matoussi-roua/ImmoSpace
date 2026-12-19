@@ -1,0 +1,16 @@
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\bin\Debug\net11.0\ImmoSpace.Application.deps.json
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\bin\Debug\net11.0\ImmoSpace.Application.dll
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\bin\Debug\net11.0\ImmoSpace.Application.pdb
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\bin\Debug\net11.0\ImmoSpace.Domain.dll
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\bin\Debug\net11.0\ImmoSpace.Domain.pdb
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\obj\Debug\net11.0\ImmoSpace.Application.csproj.AssemblyReference.cache
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\obj\Debug\net11.0\ImmoSpace.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\obj\Debug\net11.0\ImmoSpace.Application.AssemblyInfoInputs.cache
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\obj\Debug\net11.0\ImmoSpace.Application.AssemblyInfo.cs
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\obj\Debug\net11.0\ImmoSpace.Application.csproj.CoreCompileInputs.cache
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\obj\Debug\net11.0\ImmoSpace.Application.sourcelink.json
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\obj\Debug\net11.0\ImmoSpac.59FC775E.Up2Date
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\obj\Debug\net11.0\ImmoSpace.Application.dll
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\obj\Debug\net11.0\refint\ImmoSpace.Application.dll
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\obj\Debug\net11.0\ImmoSpace.Application.pdb
+C:\Users\rouam\OneDrive\Desktop\.net\ImmoSpace\ImmoSpace.Application\obj\Debug\net11.0\ref\ImmoSpace.Application.dll
