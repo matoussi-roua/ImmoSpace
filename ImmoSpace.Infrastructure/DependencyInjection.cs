@@ -2,6 +2,8 @@ using ImmoSpace.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using ImmoSpace.Application.Abstractions.Tenancy;
+using ImmoSpace.Infrastructure.Repositories;
 
 namespace ImmoSpace.Infrastructure;
 
@@ -17,6 +19,8 @@ public static class DependencyInjection
 
         services.AddDbContext<AppDbContext>(options =>
             options.UseNpgsql(connectionString));
+
+        services.AddScoped<IAgencyRepository, AgencyRepository>();
 
         return services;
     }

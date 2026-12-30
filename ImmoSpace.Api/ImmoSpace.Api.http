@@ -9,3 +9,44 @@ GET {{ImmoSpace.Api_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
+GET {{ImmoSpace.Api_HostAddress}}/api/agencies
+Accept: application/json
+
+###
+
+GET {{ImmoSpace.Api_HostAddress}}/api/agencies/00000000-0000-0000-0000-000000000001
+Accept: application/json
+
+###
+
+POST {{ImmoSpace.Api_HostAddress}}/api/agencies
+Content-Type: application/json
+
+{
+  "name": "Example Real Estate",
+  "description": "Residential and commercial property agency",
+  "email": "contact@example.com",
+  "phoneNumber": "+1-555-0100",
+  "address": "100 Main Street",
+  "logoUrl": "https://example.com/logo.png"
+}
+
+###
+
+PUT {{ImmoSpace.Api_HostAddress}}/api/agencies/00000000-0000-0000-0000-000000000001
+Content-Type: application/json
+
+{
+  "name": "Example Real Estate",
+  "description": "Updated agency description",
+  "email": "contact@example.com",
+  "phoneNumber": "+1-555-0101",
+  "address": "200 Main Street",
+  "logoUrl": "https://example.com/logo.png",
+  "status": "Active"
+}
+
+###
+
+DELETE {{ImmoSpace.Api_HostAddress}}/api/agencies/00000000-0000-0000-0000-000000000001

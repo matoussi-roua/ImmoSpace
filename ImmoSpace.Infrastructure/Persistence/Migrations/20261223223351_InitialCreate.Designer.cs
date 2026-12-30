@@ -12,8 +12,8 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 namespace ImmoSpace.Infrastructure.Persistence.Migrations;
 
 [DbContext(typeof(AppDbContext))]
-[Migration("20261222232359_InitialCreate")]
-partial class _20261222232359_InitialCreate
+[Migration("20261223223351_InitialCreate")]
+partial class _20261223223351_InitialCreate
 {
     /// <inheritdoc />
     protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -27,11 +27,9 @@ partial class _20261222232359_InitialCreate
 
         modelBuilder.Entity("ImmoSpace.Domain.Entities.Agency", b =>
             {
-                var id = b.Property<int>("Id")
+                b.Property<Guid>("Id")
                     .ValueGeneratedOnAdd()
-                    .HasColumnType("integer");
-
-                NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(id);
+                    .HasColumnType("uuid");
 
                 b.Property<string>("Address")
                     .IsRequired()
