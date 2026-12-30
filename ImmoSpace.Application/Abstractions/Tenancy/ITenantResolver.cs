@@ -2,7 +2,7 @@ namespace ImmoSpace.Application.Abstractions.Tenancy;
 
 public interface ITenantResolver
 {
-    Task<TenantInfo?> ResolveAsync(
+    Task<TenantResolutionResult?> ResolveAsync(
         Guid tenantId,
         CancellationToken cancellationToken = default
     );

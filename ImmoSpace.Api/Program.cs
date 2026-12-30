@@ -1,5 +1,8 @@
 using ImmoSpace.Application;
 using ImmoSpace.Infrastructure;
+using ImmoSpace.Application.Abstractions.Tenancy;
+using ImmoSpace.Infrastructure.Tenancy;
+using ImmoSpace.Api.Middleware;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -11,6 +14,17 @@ builder.Services.AddOpenApi();
 // swagger
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+builder.Services.AddScoped<ITenantResolver, TenantResolver>();
+builder.Services.AddScoped<TenantContext>();
+
+builder.Services.AddScoped<ITenantContext>(
+    provider => provider.GetRequiredService<TenantContext>()
+);
+
+builder.Services.AddScoped<ITenantContextSetter>(
+    provider => provider.GetRequiredService<TenantContext>()
+);
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
@@ -22,6 +36,10 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+app.UseRouting();
+
+app.UseMiddleware<TenantResolutionMiddleware>();
 
 app.UseAuthorization();
 
