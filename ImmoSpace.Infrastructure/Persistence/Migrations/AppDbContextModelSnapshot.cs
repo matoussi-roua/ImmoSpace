@@ -16,7 +16,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261222232359_InitialCreate";
+    public override string LastMigrationId => "20261223223351_InitialCreate";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -29,11 +29,9 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
 
         modelBuilder.Entity("ImmoSpace.Domain.Entities.Agency", b =>
             {
-                var id = b.Property<int>("Id")
+                b.Property<Guid>("Id")
                     .ValueGeneratedOnAdd()
-                    .HasColumnType("integer");
-
-                NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(id);
+                    .HasColumnType("uuid");
 
                 b.Property<string>("Address")
                     .IsRequired()

@@ -1,0 +1,1 @@
+// Coordinates the resolution process

@@ -1,13 +1,12 @@
 using System;
 using Microsoft.EntityFrameworkCore.Migrations;
-using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 
 #nullable disable
 
 namespace ImmoSpace.Infrastructure.Persistence.Migrations;
 
 /// <inheritdoc />
-public partial class _20261222232359_InitialCreate : Migration
+public partial class _20261223223351_InitialCreate : Migration
 {
     /// <inheritdoc />
     protected override void Up(MigrationBuilder migrationBuilder)
@@ -16,8 +15,7 @@ public partial class _20261222232359_InitialCreate : Migration
             name: "Agencies",
             columns: table => new
             {
-                Id = table.Column<int>(type: "integer", nullable: false)
-                    .Annotation("Npgsql:ValueGenerationStrategy", NpgsqlValueGenerationStrategy.IdentityByDefaultColumn),
+                Id = table.Column<Guid>(type: "uuid", nullable: false),
                 Name = table.Column<string>(type: "text", nullable: false),
                 Description = table.Column<string>(type: "text", nullable: true),
                 Email = table.Column<string>(type: "text", nullable: false),
