@@ -11,6 +11,12 @@ public class TenantResolutionMiddleware(RequestDelegate next)
         ITenantResolver tenantResolver,
         ITenantContextSetter tenantContextSetter)
     {
+        if (context.Request.Path.StartsWithSegments("/api/agencies"))
+        {
+            await next(context);
+            return;
+        }
+
         // 1. Read the tenant identifier
         if (!context.Request.Headers.TryGetValue(
                 TenantHeader, out var tenantHeader))
